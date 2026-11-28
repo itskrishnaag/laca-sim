@@ -1,0 +1,4 @@
+laca_sim
+*.o
+__pycache__/
+.DS_Store
